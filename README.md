@@ -25,7 +25,10 @@ Aplicando el módulo de distancia es posible calcular la magnitud absoluta en ba
 ## Análisis físico
 
 En la gráfica es posible observar la Secuencia Principal de estrellas, donde aquellas más calientes y luminosas están en la parte superior izquierda (menor BP-RP). A medida que las estrellas se enfrían se desplazan hacia la parte inferior derecha.
+
 El diagrama muestra dos ramas en la parte superior de la secuencia principal, donde la derecha corresponde a las Gigantes Rojas caracterizadas por una menor temperatura superficial pero muy luminosas.
+
 Se puede visualizar también una gran poblacion en la parte inferior de la gráfica que corresponden a estrellas poco luminosas pero con múltiples valores de temperatura superficial yendo desde enanas blancas (aquellas mas a la izquierda) hasta Enanas Rojas.
+
 Finalmente a partir de la distribución de estrellas se puede concluir que la muestra tomada reproduce bien la secuencia principal. Además deducir que en la población estudiada las estrellas gigantes y super gigantes no son tan comunes tal como lo predice el modelo de evolución estelar.   
 
